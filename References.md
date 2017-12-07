@@ -1,0 +1,3 @@
+* Scott Larson, created the eewiki page we used for the PS/2 Keyboard input, as well as the starting code for our VGA [PS/2 Keyboard Interface (VHDL)](https://eewiki.net/pages/viewpage.action?pageId=28278929)
+[VGA Controller (VHDL)](https://eewiki.net/pages/viewpage.action?pageId=15925278)
+* Derek-X-Wang created the pixel to text generator that we used. [VGA-Text-Generator](https://github.com/Derek-X-Wang/VGA-Text-Generator)
